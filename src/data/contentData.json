@@ -1,0 +1,137 @@
+{
+  "hero": {
+    "primaryTitle": "HOANG PHUONG THAO",
+    "secondaryTitle": "MARKETING INTERN",
+    "bodyContent": "Driven by a passion for uncovering the cultural and psychological drivers of consumer behavior, I blend analytical rigor with creative multimedia storytelling to build lasting brand trust and deliver impactful, customer-centric business growth.",
+    "bulletPoints": ["Bachelor of Digital Marketing, Major", "RMIT University, Education"],
+    "images": {
+      "portrait": "./assets/s1_portrait_editorial_01.jpg",
+      "logo": "./assets/s1_personal_brand_02.svg"
+    }
+  },
+  "contact": {
+    "primaryTitle": "CONTACT",
+    "secondaryTitle": "Personal Information",
+    "bodyContent": "",
+    "bulletPoints": [
+      { "text": "0966 694 757", "icon": "./assets/s2_icon_phone_01.svg" },
+      { "text": "@hthao.work@gmail.com", "icon": "./assets/s2_icon_email_02.svg" },
+      { "text": "linkedin.com/in/pthaohoang", "icon": "./assets/s2_icon_linkedin_03.svg", "link": "https://linkedin.com/in/pthaohoang" },
+      { "text": "Ho Chi Minh City, Vietnam", "icon": "./assets/s2_icon_location_04.svg" }
+    ],
+    "images": {
+      "background": "./assets/s2_lifestyle_workspace_05.jpg"
+    }
+  },
+  "skills": {
+    "primaryTitle": "SKILLS & CERTIFICATIONS",
+    "secondaryTitle": "Technical, Employability & Language",
+    "bodyContent": "Language: English (IELTS 7.0 | 7.0 Speaking)",
+    "bulletsCategory": {
+      "Technical": [
+        "Market Research & Data Analysis (SPSS/Excel).",
+        "Content Marketing & Marketing Strategy Planning (Linkedin Certificate).",
+        "Video Production & Editing (Premiere/CapCut).",
+        "Visual Design (Canva)."
+      ],
+      "Employability": [
+        "Leadership in teams of 4-7 individuals.",
+        "Clear communication in cross-functional teams.",
+        "Perseverance, Attention to Detail, Critical Thinking."
+      ]
+    },
+    "images": {
+      "spss": "./assets/s3_tool_spss_01.png",
+      "premiere": "./assets/s3_tool_premiere_02.png",
+      "cert": "./assets/s3_cert_linkedin_03.png",
+      "abstract": "./assets/s3_abstract_mindset_04.jpg"
+    }
+  },
+  "education": {
+    "primaryTitle": "EDUCATION & COURSE-BASED EXPERIENCE",
+    "secondaryTitle": "RMIT University | Expected Graduation: Jan 2027",
+    "bodyContent": "Bachelor of Digital Marketing (Minor: Global Business)",
+    "bulletPoints": [
+      "Attended Competition: L'Oreal Brainstorm Innovation Competition in Australia | 2025",
+      "Project: New innovative Male Grooming & Hair-loss Solution for L'Oréal Men Expert."
+    ],
+    "images": {
+      "logo": "./assets/s4_logo_rmit_01.svg",
+      "mockup": "./assets/s4_loreal_mockup_02.jpg"
+    }
+  },
+  "projects": [
+    {
+      "id": "samsung",
+      "timeline": "Feb 2025 - May 2025",
+      "tags": ["Course: Marketing Communication"],
+      "primaryTitle": "Integrated Marketing Communication Plan in Australia",
+      "bodyContent": "Led 4-member team in developing a comprehensive [Pill Highlight: Integrate marketing communication plan], 1,000-word report and [Pill Highlight: 2-page creative brief] for launching Samsung's Ballie Robot in Australia.",
+      "bulletPoints": [
+        "RESPONSIBILITIES: Creative Idea Generation, Target Customer Analysis & Deployment Plan regarding Media and Creative Strategy and Media Schedule.",
+        "ACHIEVEMENT: Gain High Distinction [Pill Highlight: 87.5/100]"
+      ],
+      "images": {
+        "logo": "./assets/s5_logo_samsung_01.svg"
+      }
+    },
+    {
+      "id": "lemonade",
+      "timeline": "March 2025 - May 2025",
+      "tags": ["Course: Global Branding"],
+      "primaryTitle": "Brand Launch Project in Thailand",
+      "bodyContent": "Led team in developing market entry strategy, international market analysis, culminating in 15-minute pitch.",
+      "bulletPoints": [
+        "RESPONSIBILITIES: Different market analysis, Customer Insight Exploration, Brand Guideline Determination & Marketing Communications Plan Development (Creative Strategies, Tactics & Scheduling).",
+        "ACHIEVEMENT: Gain Distinction [Pill Highlight: 75.8/100]"
+      ],
+      "images": {
+        "logo": "./assets/s6_logo_lemonade_01.svg"
+      }
+    },
+    {
+      "id": "ddreamer",
+      "timeline": "Nov 2024 - Jan 2024",
+      "tags": ["Course: Marketing Intelligence"],
+      "primaryTitle": "Market Research Project in Vietnam",
+      "bodyContent": "Analyzed marketing problems, designed and executed market research project in response to client brief.",
+      "bulletPoints": [
+        "RESPONSIBILITIES: Data Analysis using SPSS to interpret market research results and drive sound tactical and strategic business recommendations.",
+        "ACHIEVEMENT: [Pill Highlight: Top 6 Finalists] - Marketing Intelligence course - Market Research Pitching held at RMIT Hanoi & SGS Campus."
+      ],
+      "images": {
+        "logo": "./assets/s7_logo_ddreamer_01.svg"
+      }
+    }
+  ],
+  "workExperience": {
+    "primaryTitle": "WORK EXPERIENCE",
+    "secondaryTitle": "Video Editor & Marketing Coordinator | 2024-Present",
+    "bodyContent": "Freelance & Dieu Hai Spa\nResponsibilities: Support planning, organizing and executing seasonal events and social content targeting low-to-mid income customers to rise sales and brand loyalty.",
+    "bulletPoints": [
+      "Achievements:",
+      "Run out 100 \"Tet Lucky Tree\" service-based rewards within 2 days.",
+      "Gained 25% increase in new customers in Q3.2024 and 63% retention rate."
+    ],
+    "images": {
+      "spa": "./assets/s8_spa_aesthetic_01.jpg",
+      "metric": "./assets/s8_metric_growth_02.svg",
+      "timeline": "./assets/s8_video_timeline_03.jpg"
+    }
+  },
+  "extracurricular": {
+    "primaryTitle": "EXTRA-CURRICULUM EXPERIENCE",
+    "secondaryTitle": "Vice Head of Communication, Video Editor | 2023-2025",
+    "bodyContent": "RMIT Hanoi Musical Theatre Club\nProject: 2-day \"Bonnie and Clyde\" musical show in Jan 2024\nResponsibilities: Co-developed content plan, ideated, filmed and edited short & long-form videos (recap), targeting Gen Z via Facebook, Instagram & TikTok for promoting musical shows.",
+    "bulletPoints": [
+      "Achievements:",
+      "Increase Facebook page followers of 32.3% in 2 months.",
+      "Sold-out 400 tickets for 2-day show."
+    ],
+    "images": {
+      "live": "./assets/s9_live_performance_01.jpg",
+      "bts": "./assets/s9_bts_participation_02.jpg",
+      "metrics": "./assets/s9_metric_tickets_03.svg"
+    }
+  }
+}

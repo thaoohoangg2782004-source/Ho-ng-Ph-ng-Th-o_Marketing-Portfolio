@@ -1,0 +1,9 @@
+export { default as S1Hero } from './S1Hero';
+export { default as S2Contact } from './S2Contact';
+export { default as S3Skills } from './S3Skills';
+export { default as S4Education } from './S4Education';
+export { default as S5Samsung } from './S5Samsung';
+export { default as S6Lemonade } from './S6Lemonade';
+export { default as S7DDreamer } from './S7DDreamer';
+export { default as S8WorkExp } from './S8WorkExp';
+export { default as S9ExtraCur } from './S9ExtraCur';
